@@ -1,0 +1,1 @@
+We've been discussing the process of joining the modules correspondig to both subteams, as well as the final join of all four modules from the whole course.
