@@ -1,0 +1,1 @@
+Still having trouble with kafka and do not know how to solve it. We discussed it with the other team and reasigned work to be done.
