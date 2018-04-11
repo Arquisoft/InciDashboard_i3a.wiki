@@ -1,0 +1,1 @@
+We discussed several problems we had while implementing the module, and some possible approaches in order to make it work.  Most of the code still has to be revised and finished, as we could not do it because of the issues we had with kafka and zookeeper.
