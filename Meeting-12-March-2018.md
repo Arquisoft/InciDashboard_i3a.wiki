@@ -1,0 +1,1 @@
+We've been discussing the load tests that need to be performed. The tool we are going to use is Gatling. Not yet assignet to anyone
