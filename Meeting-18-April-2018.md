@@ -1,0 +1,1 @@
+Some of the members of our team met with the other team in order to discuss some issues we still have to do, and ask them how would be the best way to implement them facing the merge of both modules into one single proyect. 
